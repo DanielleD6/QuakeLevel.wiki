@@ -7,3 +7,4 @@
 * [Playtest 1](https://github.com/DanielleD6/QuakeLevel/wiki/Playtest-1)
 * [Greybox Iteration](https://github.com/DanielleD6/QuakeLevel/wiki/Greybox-Iteration)
 * [Texturing](https://github.com/DanielleD6/QuakeLevel/wiki/Texturing)
+* [Lighting](https://github.com/DanielleD6/QuakeLevel/wiki/Lighting)
